@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jeremiah Brian Ngige — Fullstack Software Developer</title>
+  <meta name="description" content="Portfolio of Jeremiah Brian Ngige — Fullstack Software Developer with 5+ years of experience in Flutter, Python Django, React JS, AWS, Azure, and System Architecture." />
+  <meta property="og:title" content="Jeremiah Brian Ngige — Fullstack Software Developer" />
+  <meta property="og:description" content="5+ years building world-class mobile & web applications. Flutter • Django • React • AWS • Azure." />
+  <meta property="og:type" content="website" />
+
+  <link rel="stylesheet" href="index.css" />
+  <!-- Lucide Icons (lightweight SVG icon library) -->
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+</head>
+<body>
+
+  <!-- Ambient background orbs -->
+  <div class="ambient-bg">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
+
+  <!-- ====== NAVBAR ====== -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="#" class="navbar-brand">JBN.</a>
+      <ul class="navbar-links" id="navLinks">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ====== HERO ====== -->
+  <section class="hero" id="hero">
+    <div class="container">
+      <div class="hero-content reveal">
+        <p class="hero-greeting">Hello, I'm</p>
+        <h1 class="hero-name">Jeremiah Brian <span class="gradient-text">Ngige</span></h1>
+        <p class="hero-title">
+          <span id="typingText"></span><span class="typing-cursor"></span>
+        </p>
+        <p class="hero-desc">
+          Fullstack Software Developer with 5+ years of experience crafting high-performance mobile
+          and web applications. I turn ambitious ideas into polished, scalable products.
+        </p>
+        <div class="hero-buttons">
+          <a href="#contact" class="btn btn-primary">
+            <i data-lucide="send" style="width:18px;height:18px"></i> Get in Touch
+          </a>
+          <a href="https://github.com/JeremiahNgige" target="_blank" class="btn btn-outline">
+            <i data-lucide="github" style="width:18px;height:18px"></i> View GitHub
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal">
+        <div class="hero-image-wrapper">
+          <img src="hero-profile.png" alt="Jeremiah Brian Ngige" class="hero-image" />
+          <div class="floating-badge">
+            <span class="badge-icon">🚀</span> 5+ Years Exp
+          </div>
+          <div class="floating-badge">
+            <span class="badge-icon">📱</span> 20+ Apps
+          </div>
+          <div class="floating-badge">
+            <span class="badge-icon">⭐</span> 4.9 Rating
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== ABOUT ====== -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="about-text reveal">
+        <span class="section-label">About Me</span>
+        <h2 class="section-title">Building Digital <span class="gradient-text">Experiences</span></h2>
+        <p>
+          I'm a passionate Fullstack Software Developer based in Nairobi, Kenya.
+          With over five years of hands-on experience, I specialise in building robust mobile apps
+          with <strong>Flutter</strong>, scalable backends with <strong>Python Django</strong>,
+          and dynamic frontends with <strong>React JS</strong>.
+        </p>
+        <p>
+          I've shipped products used by thousands — from AI-powered beauty apps to school management
+          systems and membership platforms. My work spans the full stack: from system architecture
+          and cloud infrastructure on <strong>AWS & Azure</strong> to pixel-perfect user interfaces.
+        </p>
+        <p>
+          I'm currently deepening my expertise in <strong>AI/ML</strong> and always looking for
+          challenging projects that push the boundaries of what software can do.
+        </p>
+      </div>
+
+      <div class="about-stats-wrapper reveal">
+        <div class="about-stats">
+          <div class="stat-card">
+            <div class="stat-number" data-target="5">0</div>
+            <div class="stat-label">Years of Experience</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number" data-target="20">0</div>
+            <div class="stat-label">Apps Published</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number" data-target="62">0</div>
+            <div class="stat-label">GitHub Repos</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== SKILLS ====== -->
+  <section class="skills" id="skills">
+    <div class="container">
+      <div class="reveal">
+        <span class="section-label">What I Work With</span>
+        <h2 class="section-title">Technical <span class="gradient-text">Skills</span></h2>
+        <p class="section-subtitle">Technologies and tools I use to bring products to life.</p>
+      </div>
+
+      <div class="skills-grid">
+        <!-- Mobile -->
+        <div class="skill-category reveal">
+          <div class="skill-category-header">
+            <div class="skill-category-icon">📱</div>
+            <h3 class="skill-category-name">Mobile Development</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">Flutter</span>
+            <span class="skill-tag">Dart</span>
+            <span class="skill-tag">Kotlin</span>
+            <span class="skill-tag">iOS</span>
+            <span class="skill-tag">Android</span>
+          </div>
+        </div>
+
+        <!-- Frontend -->
+        <div class="skill-category reveal">
+          <div class="skill-category-header">
+            <div class="skill-category-icon">🖥️</div>
+            <h3 class="skill-category-name">Frontend Development</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">React JS</span>
+            <span class="skill-tag">Angular</span>
+            <span class="skill-tag">TypeScript</span>
+            <span class="skill-tag">JavaScript</span>
+            <span class="skill-tag">HTML / CSS</span>
+          </div>
+        </div>
+
+        <!-- Backend -->
+        <div class="skill-category reveal">
+          <div class="skill-category-header">
+            <div class="skill-category-icon">⚙️</div>
+            <h3 class="skill-category-name">Backend Development</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">Python</span>
+            <span class="skill-tag">Django</span>
+            <span class="skill-tag">REST APIs</span>
+            <span class="skill-tag">PostgreSQL</span>
+            <span class="skill-tag">Firebase</span>
+          </div>
+        </div>
+
+        <!-- Cloud & Infra -->
+        <div class="skill-category reveal">
+          <div class="skill-category-header">
+            <div class="skill-category-icon">☁️</div>
+            <h3 class="skill-category-name">Cloud & Architecture</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">AWS</span>
+            <span class="skill-tag">Azure</span>
+            <span class="skill-tag">System Architecture</span>
+            <span class="skill-tag">CI/CD</span>
+            <span class="skill-tag">Docker</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== EXPERIENCE ====== -->
+  <section class="experience" id="experience">
+    <div class="container">
+      <div class="reveal">
+        <span class="section-label">Where I've Worked</span>
+        <h2 class="section-title">Professional <span class="gradient-text">Experience</span></h2>
+      </div>
+
+      <div class="timeline">
+        <!-- Smart Mirror LLC -->
+        <div class="timeline-item reveal">
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <div>
+                <h3 class="timeline-company">Smart Mirror LLC</h3>
+                <p class="timeline-role">Mobile Developer (Flutter)</p>
+              </div>
+              <span class="timeline-period">Current</span>
+            </div>
+            <p class="timeline-desc">
+              Building <strong>ForeverBeauty</strong> — a cross-platform skincare, makeup, and face-yoga app
+              rated <strong>4.7★</strong> with 298+ ratings on the App Store. Developed with Flutter for both
+              iOS and Android, serving thousands of users globally.
+            </p>
+            <div class="timeline-tags">
+              <span class="timeline-tag">Flutter</span>
+              <span class="timeline-tag">Dart</span>
+              <span class="timeline-tag">iOS</span>
+              <span class="timeline-tag">Android</span>
+              <span class="timeline-tag">Firebase</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Africa Cloud Space -->
+        <div class="timeline-item reveal">
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <div>
+                <h3 class="timeline-company">Africa Cloud Space Ltd</h3>
+                <p class="timeline-role">Fullstack Developer</p>
+              </div>
+              <span class="timeline-period">Professional</span>
+            </div>
+            <p class="timeline-desc">
+              Developed and maintained <strong>18+ published applications</strong> including school management portals
+              (My Cloud School Portal, Kiota School), membership systems (ISK, IHRM, MSK, PSK, AAK, GSK),
+              a water billing system, and fleet tracking solutions. Built full-stack solutions with Django backends
+              and Flutter frontends.
+            </p>
+            <div class="timeline-tags">
+              <span class="timeline-tag">Flutter</span>
+              <span class="timeline-tag">Django</span>
+              <span class="timeline-tag">React</span>
+              <span class="timeline-tag">AWS</span>
+              <span class="timeline-tag">PostgreSQL</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Silqu -->
+        <div class="timeline-item reveal">
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <div>
+                <h3 class="timeline-company">Silqu Limited</h3>
+                <p class="timeline-role">Software Developer</p>
+              </div>
+              <span class="timeline-period">Professional</span>
+            </div>
+            <p class="timeline-desc">
+              Developed the <strong>SILQU</strong> platform, rated <strong>4.9★</strong> on Google Play,
+              along with <strong>Silqu Agent</strong> and <strong>iResidence</strong> applications. Focused on
+              delivering elegant, high-performance mobile experiences with robust backend architecture.
+            </p>
+            <div class="timeline-tags">
+              <span class="timeline-tag">Flutter</span>
+              <span class="timeline-tag">System Design</span>
+              <span class="timeline-tag">Azure</span>
+              <span class="timeline-tag">REST APIs</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== PROJECTS ====== -->
+  <section class="projects" id="projects">
+    <div class="container">
+      <div class="reveal">
+        <span class="section-label">Featured Work</span>
+        <h2 class="section-title">Selected <span class="gradient-text">Projects</span></h2>
+        <p class="section-subtitle">A selection of apps and platforms I've built and contributed to.</p>
+      </div>
+
+      <div class="projects-grid">
+
+        <!-- ForeverBeauty -->
+        <div class="project-card reveal">
+          <div class="project-card-header">
+            <div class="project-icon">💅</div>
+            <div>
+              <h3 class="project-name">ForeverBeauty</h3>
+              <p class="project-company">Smart Mirror LLC</p>
+            </div>
+          </div>
+          <div class="project-card-body">
+            <p>AI-powered skincare, makeup, and face-yoga app. Cross-platform Flutter application with personalised beauty routines and tutorials.</p>
+            <div class="project-rating">⭐ 4.7 — 298 Ratings</div>
+          </div>
+          <div class="project-card-footer">
+            <a href="https://play.google.com/store/apps/details?id=com.smartmirror.saral" target="_blank" class="project-link">
+              <i data-lucide="smartphone" style="width:14px;height:14px"></i> Google Play
+            </a>
+            <a href="https://apps.apple.com/us/app/foreverbeauty-skincare-makeup/id1438735059" target="_blank" class="project-link">
+              <i data-lucide="apple" style="width:14px;height:14px"></i> App Store
+            </a>
+          </div>
+        </div>
+
+        <!-- SILQU -->
+        <div class="project-card reveal">
+          <div class="project-card-header">
+            <div class="project-icon">🏢</div>
+            <div>
+              <h3 class="project-name">SILQU</h3>
+              <p class="project-company">Silqu Limited</p>
+            </div>
+          </div>
+          <div class="project-card-body">
+            <p>A premium platform app with seamless user experience, robust architecture, and high user satisfaction across its user base.</p>
+            <div class="project-rating">⭐ 4.9 — Top Rated</div>
+          </div>
+          <div class="project-card-footer">
+            <a href="https://play.google.com/store/apps/details?id=com.silqu.app" target="_blank" class="project-link">
+              <i data-lucide="smartphone" style="width:14px;height:14px"></i> Google Play
+            </a>
+          </div>
+        </div>
+
+        <!-- Cloud School Portal -->
+        <div class="project-card reveal">
+          <div class="project-card-header">
+            <div class="project-icon">🎓</div>
+            <div>
+              <h3 class="project-name">My Cloud School Portal</h3>
+              <p class="project-company">Africa Cloud Space Ltd</p>
+            </div>
+          </div>
+          <div class="project-card-body">
+            <p>Comprehensive school management system enabling parents, teachers, and administrators to manage academics, attendance, and communication.</p>
+            <div class="project-rating">⭐ 4.2 — School Management</div>
+          </div>
+          <div class="project-card-footer">
+            <a href="https://play.google.com/store/apps/details?id=com.africacloudspace.apps.emis" target="_blank" class="project-link">
+              <i data-lucide="smartphone" style="width:14px;height:14px"></i> Google Play
+            </a>
+          </div>
+        </div>
+
+        <!-- iResidence -->
+        <div class="project-card reveal">
+          <div class="project-card-header">
+            <div class="project-icon">🏠</div>
+            <div>
+              <h3 class="project-name">iResidence</h3>
+              <p class="project-company">Silqu Limited</p>
+            </div>
+          </div>
+          <div class="project-card-body">
+            <p>A residential management solution that streamlines property operations, tenant communication, and facility management in a single app.</p>
+          </div>
+          <div class="project-card-footer">
+            <a href="https://play.google.com/store/apps/details?id=com.iresident.app" target="_blank" class="project-link">
+              <i data-lucide="smartphone" style="width:14px;height:14px"></i> Google Play
+            </a>
+          </div>
+        </div>
+
+        <!-- ACS Water Billing -->
+        <div class="project-card reveal">
+          <div class="project-card-header">
+            <div class="project-icon">💧</div>
+            <div>
+              <h3 class="project-name">ACS Water Billing</h3>
+              <p class="project-company">Africa Cloud Space Ltd</p>
+            </div>
+          </div>
+          <div class="project-card-body">
+            <p>Automated water billing and consumption tracking system, helping utility companies manage meter readings, invoicing, and customer accounts.</p>
+            <div class="project-rating">⭐ 5.0 — Perfect Rating</div>
+          </div>
+          <div class="project-card-footer">
+            <a href="https://play.google.com/store/apps/details?id=com.acs_waterbilling.app" target="_blank" class="project-link">
+              <i data-lucide="smartphone" style="width:14px;height:14px"></i> Google Play
+            </a>
+          </div>
+        </div>
+
+        <!-- SafeRide Minder -->
+        <div class="project-card reveal">
+          <div class="project-card-header">
+            <div class="project-icon">🚌</div>
+            <div>
+              <h3 class="project-name">SafeRide Minder</h3>
+              <p class="project-company">Africa Cloud Space Ltd</p>
+            </div>
+          </div>
+          <div class="project-card-body">
+            <p>Fleet tracking and school transport safety platform. Real-time GPS monitoring, route management, and parent notifications for school buses.</p>
+          </div>
+          <div class="project-card-footer">
+            <a href="https://play.google.com/store/apps/details?id=apps.africacloudspace.trd" target="_blank" class="project-link">
+              <i data-lucide="smartphone" style="width:14px;height:14px"></i> Google Play
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== CONTACT ====== -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="contact-info reveal">
+        <span class="section-label">Say Hello</span>
+        <h2 class="section-title">Let's Work <span class="gradient-text">Together</span></h2>
+        <p class="section-subtitle">Have a project in mind or just want to say hi? I'd love to hear from you.</p>
+
+        <div class="contact-info-list">
+          <div class="contact-info-item">
+            <div class="contact-info-icon">
+              <i data-lucide="mail" style="width:22px;height:22px"></i>
+            </div>
+            <div>
+              <p class="contact-info-label">Email</p>
+              <p class="contact-info-value">
+                <a href="mailto:brianjeremy123789@gmail.com">brianjeremy123789@gmail.com</a>
+              </p>
+            </div>
+          </div>
+
+          <div class="contact-info-item">
+            <div class="contact-info-icon">
+              <i data-lucide="linkedin" style="width:22px;height:22px"></i>
+            </div>
+            <div>
+              <p class="contact-info-label">LinkedIn</p>
+              <p class="contact-info-value">
+                <a href="https://www.linkedin.com/in/jeremiah-ngige-388397115/" target="_blank">Jeremiah Ngige</a>
+              </p>
+            </div>
+          </div>
+
+          <div class="contact-info-item">
+            <div class="contact-info-icon">
+              <i data-lucide="github" style="width:22px;height:22px"></i>
+            </div>
+            <div>
+              <p class="contact-info-label">GitHub</p>
+              <p class="contact-info-value">
+                <a href="https://github.com/JeremiahNgige" target="_blank">JeremiahNgige</a>
+              </p>
+            </div>
+          </div>
+
+          <div class="contact-info-item">
+            <div class="contact-info-icon">
+              <i data-lucide="map-pin" style="width:22px;height:22px"></i>
+            </div>
+            <div>
+              <p class="contact-info-label">Location</p>
+              <p class="contact-info-value">Nairobi, Kenya</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-form-card reveal">
+        <form class="contact-form" id="contactForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" name="name" placeholder="John Doe" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Your Email</label>
+              <input type="email" id="email" name="email" placeholder="john@example.com" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" placeholder="Project Inquiry" />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" placeholder="Tell me about your project..." rows="5" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">
+            <i data-lucide="send" style="width:18px;height:18px"></i> Send Message
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== FOOTER ====== -->
+  <footer class="footer">
+    <div class="container">
+      <p class="footer-text">© 2026 Jeremiah Brian Ngige. Crafted with precision.</p>
+      <div class="footer-socials">
+        <a href="https://github.com/JeremiahNgige" target="_blank" aria-label="GitHub">
+          <i data-lucide="github" style="width:20px;height:20px"></i>
+        </a>
+        <a href="https://www.linkedin.com/in/jeremiah-ngige-388397115/" target="_blank" aria-label="LinkedIn">
+          <i data-lucide="linkedin" style="width:20px;height:20px"></i>
+        </a>
+        <a href="mailto:brianjeremy123789@gmail.com" aria-label="Email">
+          <i data-lucide="mail" style="width:20px;height:20px"></i>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="index.js"></script>
+</body>
+</html>
