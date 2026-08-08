@@ -1100,6 +1100,82 @@ img { max-width: 100%; display: block; }
 }
 
 
+
+/* ---------- Tech Bubbles ---------- */
+.tech-bubbles {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 0;
+}
+
+.tech-bubble {
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  box-shadow: 
+    inset 0 0 20px rgba(255, 255, 255, 0.1), 
+    inset -4px -4px 10px rgba(0, 0, 0, 0.2),
+    0 8px 24px rgba(0, 0, 0, 0.3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  animation: float-erratic infinite ease-in-out alternate;
+  border: 1px solid rgba(255,255,255,0.1);
+}
+
+.tech-bubble::before {
+  content: '';
+  position: absolute;
+  top: 10%;
+  left: 20%;
+  width: 30%;
+  height: 30%;
+  background: radial-gradient(circle, rgba(255,255,255,0.4) 0%, transparent 70%);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.tech-bubble img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  filter: drop-shadow(0 4px 6px rgba(0,0,0,0.5));
+  transform: perspective(400px) rotateY(15deg) rotateX(10deg);
+  transition: transform 0.3s;
+}
+
+.invert-logo {
+  filter: brightness(0) invert(1) drop-shadow(0 4px 6px rgba(0,0,0,0.5)) !important;
+}
+
+@keyframes float-erratic {
+  0% { transform: translate(0, 0) rotate(0deg) scale(1); }
+  25% { transform: translate(40px, -60px) rotate(15deg) scale(1.05); }
+  50% { transform: translate(-30px, -90px) rotate(-10deg) scale(0.95); }
+  75% { transform: translate(50px, 30px) rotate(20deg) scale(1.02); }
+  100% { transform: translate(-40px, 60px) rotate(-15deg) scale(1); }
+}
+
+/* Individual sizes, positions and animation timings */
+.tb-1 { top: 10%; left: 8%; width: 100px; height: 100px; animation-duration: 22s; animation-delay: 0s; }
+.tb-2 { top: 25%; right: 12%; width: 80px; height: 80px; animation-duration: 26s; animation-delay: -3s; }
+.tb-3 { top: 45%; left: 4%; width: 90px; height: 90px; animation-duration: 21s; animation-delay: -7s; }
+.tb-4 { bottom: 25%; right: 8%; width: 110px; height: 110px; animation-duration: 28s; animation-delay: -11s; }
+.tb-5 { bottom: 12%; left: 15%; width: 85px; height: 85px; animation-duration: 24s; animation-delay: -5s; }
+.tb-6 { top: 55%; right: 4%; width: 95px; height: 95px; animation-duration: 23s; animation-delay: -15s; }
+.tb-7 { top: 5%; left: 35%; width: 75px; height: 75px; animation-duration: 20s; animation-delay: -8s; }
+.tb-8 { bottom: 8%; right: 30%; width: 90px; height: 90px; animation-duration: 25s; animation-delay: -13s; }
+.tb-9 { top: 65%; left: 22%; width: 105px; height: 105px; animation-duration: 29s; animation-delay: -2s; }
+.tb-10 { top: 75%; right: 28%; width: 80px; height: 80px; animation-duration: 19s; animation-delay: -10s; }
+
 /* ---------- Responsive ---------- */
 @media (max-width: 1024px) {
   .hero .container {
